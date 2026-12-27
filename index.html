@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FeedOut Agri – Mobiele voerfabriek op uw erf</title>
+    <meta name="description" content="FeedOut Agri is gespecialiseerd in het mobiel verwerken van losse grondstoffen tot hoogwaardig veevoer. Lokaal, circulair en efficiënt.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ════════════════════════════════════════════ -->
+    <!-- Tijdelijke aankondiging – demonstratie       -->
+    <!-- ════════════════════════════════════════════ -->
+    <div class="announcement-bar" id="announcementBar">
+        <div class="announcement-inner">
+            <span class="announcement-badge">📅 AANKONDIGING</span>
+            <span class="announcement-text">
+                <strong>Demonstratiedag FeedOut Agri</strong> —
+                Wo 20 jan 2027 · 13:30 uur ·
+                <a href="#contact" class="announcement-link">Meld u aan →</a>
+            </span>
+            <button class="announcement-close" onclick="closeAnnouncement()" aria-label="Sluiten">&times;</button>
+        </div>
+    </div>
+
+    <!-- ════════════════════════════════════════════ -->
+    <!-- Header / Navigatie                          -->
+    <!-- ════════════════════════════════════════════ -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="#" class="logo">
+                <img src="images/logo.png" alt="FeedOut Agri" class="logo-img">
+            </a>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#diensten" class="nav-link">Diensten</a></li>
+                    <li><a href="#werkwijze" class="nav-link">Werkwijze</a></li>
+                    <li><a href="#voordelen" class="nav-link">Voordelen</a></li>
+                    <li><a href="#over-ons" class="nav-link">Over ons</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ════════════════════════════════════════════ -->
+    <!-- Hero                                        -->
+    <!-- ════════════════════════════════════════════ -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-tagline">LOKAAL · CIRCULAIR · EFFICIËNT</div>
+            <h1 class="hero-title">De mobiele voerfabriek op uw erf.</h1>
+            <p class="hero-subtitle">
+                Van losse grondstoffen naar hoogwaardig veevoer.<br>
+                Professioneel verwerkt op locatie.
+            </p>
+            <div class="hero-actions">
+                <a href="#diensten" class="btn btn-primary">Ontdek de mogelijkheden</a>
+                <a href="#contact" class="btn btn-secondary">Neem contact op</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════ -->
+    <!-- Intro                                       -->
+    <!-- ════════════════════════════════════════════ -->
+    <section class="section section-light" id="intro">
+        <div class="container">
+            <div class="intro-grid">
+                <div class="intro-text">
+                    <h2>Uw grondstoffen. Uw veevoer.</h2>
+                    <p>FeedOut Agri brengt de akkerbouw en veehouderij dichter bij elkaar. Met onze mobiele voerfabriek verwerken wij uw eigen of lokaal ingekochte grondstoffen direct op locatie tot hoogwaardig veevoer.</p>
+                    <p>Van malen en mengen tot het nauwkeurig afwegen en toevoegen van vloeistoffen — wij stemmen de verwerking af op uw wensen en bedrijfsvoering.</p>
+                    <p class="intro-claim"><strong>FeedOut Agri – U vraagt, wij malen. Waar u maar wilt!</strong></p>
+                </div>
+                <div class="intro-image">
+                    <img src="images/yard-fan-dark.png" alt="FeedOut Agri mobiele voerfabriek" class="intro-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════ -->
+    <!-- Diensten                                    -->
+    <!-- ════════════════════════════════════════════ -->
+    <section class="section section-dark" id="diensten">
+        <div class="container">
+            <div class="section-header">
+                <h2>Onze diensten</h2>
+                <p>Alles wat u nodig heeft voor de verwerking van uw grondstoffen</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="20" stroke="#7BB545" stroke-width="3" fill="none"/><circle cx="32" cy="32" r="10" stroke="#7BB545" stroke-width="2" fill="none" stroke-dasharray="4 4"/><circle cx="32" cy="32" r="3" fill="#7BB545"/></svg>
+                    </div>
+                    <h3>Malen</h3>
+                    <p>Grondstoffen verwerken tot de gewenste fijnheid. Van grof tot fijn, afgestemd op uw vee en voersamenstelling.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none"><path d="M16 32 L28 44 L48 20" stroke="#7BB545" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="32" cy="32" r="20" stroke="#7BB545" stroke-width="2" fill="none" stroke-dasharray="4 4"/></svg>
+                    </div>
+                    <h3>Mengen</h3>
+                    <p>Een homogeen voermengsel op maat. Alle componenten worden gelijkmatig verdeeld voor een consistente kwaliteit.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none"><rect x="14" y="24" width="36" height="20" rx="2" stroke="#7BB545" stroke-width="3" fill="none"/><path d="M28 24 V18 H36 V24" stroke="#7BB545" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M22 38 H42" stroke="#7BB545" stroke-width="2"/><path d="M22 42 H42" stroke="#7BB545" stroke-width="2"/></svg>
+                    </div>
+                    <h3>Afwegen</h3>
+                    <p>Nauwkeurige dosering van grondstoffen. Elke batch wordt exact afgewogen voor de optimale voedersamenstelling.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none"><path d="M12 40 Q32 48 52 40" stroke="#7BB545" stroke-width="3" fill="none"/><path d="M12 40 Q12 28 20 28" stroke="#7BB545" stroke-width="3" fill="none"/><path d="M52 40 Q52 28 44 28" stroke="#7BB545" stroke-width="3" fill="none"/><circle cx="32" cy="24" r="4" fill="#7BB545"/></svg>
+                    </div>
+                    <h3>Vloeistoffen toevoegen</h3>
+                    <p>Onder andere voor het verminderen van stofvorming. Nauwkeurige toevoeging van vloeibare componenten.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════ -->
+    <!-- Werkwijze                                   -->
+    <!-- ════════════════════════════════════════════ -->
+    <section class="section section-light" id="werkwijze">
+        <div class="container">
+            <div class="section-header">
+                <h2>Hoe het werkt</h2>
+                <p>In vier eenvoudige stappen naar uw eigen voer</p>
+            </div>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Grondstoffen aanleveren</h3>
+                    <p>U levert uw eigen of lokaal ingekochte grondstoffen aan. Denk aan granen, mais, eiwitrijke gewassen en andere voedermiddelen.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Receptuur bepalen</h3>
+                    <p>Samen met u stellen we de ideale voersamenstelling vast. Afgestemd op uw vee, bedrijfsdoelen en beschikbare grondstoffen.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Mobiele verwerking</h3>
+                    <p>Onze Tropper Farm Mix 7516 komt naar uw erf. Malen, mengen, afwegen en vloeistoffen toevoegen — alles in één proces.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Klaar voor gebruik</h3>
+                    <p>Het hoogwaardige veevoer is direct klaar voor gebruik. U bespaart op transport en heeft volledige controle over uw voer.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════ -->
+    <!-- Voordelen                                   -->
+    <!-- ════════════════════════════════════════════ -->
+    <section class="section section-dark" id="voordelen">
+        <div class="container">
+            <div class="section-header">
+                <h2>Waarom FeedOut Agri?</h2>
+                <p>De voordelen van mobiele voerverwerking op uw erf</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="20" stroke="#1B3F2B" stroke-width="2" fill="#F5F2EB"/><path d="M16 24 L22 30 L32 18" stroke="#7BB545" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <div class="benefit-text">
+                        <h3>Besparen op voerkosten</h3>
+                        <p>Door eigen grondstoffen te verwerken bespaart u aanzienlijk op de kosten van kant-en-klaar voer.</p>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="20" stroke="#1B3F2B" stroke-width="2" fill="#F5F2EB"/><path d="M14 30 Q20 18 24 20 Q28 22 34 30" stroke="#7BB545" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M14 30 Q24 24 34 30" stroke="#7BB545" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+                    </div>
+                    <div class="benefit-text">
+                        <h3>Minder transportbewegingen</h3>
+                        <p>Geen dure en vervuilende transporten van voer. De verwerking vindt plaats op uw eigen erf.</p>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="20" stroke="#1B3F2B" stroke-width="2" fill="#F5F2EB"/><path d="M16 32 L24 14 L32 32" stroke="#7BB545" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 28 L30 28" stroke="#7BB545" stroke-width="2" fill="none"/></svg>
+                    </div>
+                    <div class="benefit-text">
+                        <h3>Eigen grondstoffen optimaal benutten</h3>
+                        <p>Haal het maximale uit uw eigen geteelde gewassen en reststromen.</p>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="20" stroke="#1B3F2B" stroke-width="2" fill="#F5F2EB"/><path d="M14 24 H34" stroke="#7BB545" stroke-width="3" stroke-linecap="round"/><path d="M24 14 V34" stroke="#7BB545" stroke-width="3" stroke-linecap="round"/></svg>
+                    </div>
+                    <div class="benefit-text">
+                        <h3>Meer controle over uw voersamenstelling</h3>
+                        <p>U bepaalt zelf wat er in het voer gaat. Geen onnodige toevoegingen, precies wat uw vee nodig heeft.</p>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="20" stroke="#1B3F2B" stroke-width="2" fill="#F5F2EB"/><rect x="16" y="20" width="16" height="12" rx="2" stroke="#7BB545" stroke-width="2" fill="none"/><path d="M20 20 V16 H28 V20" stroke="#7BB545" stroke-width="2" fill="none"/></svg>
+                    </div>
+                    <div class="benefit-text">
+                        <h3>Verwerking direct op locatie</h3>
+                        <p>De mobiele voerfabriek komt naar u toe. Geen omkijken naar transport of opslag.</p>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="20" stroke="#1B3F2B" stroke-width="2" fill="#F5F2EB"/><path d="M14 28 Q24 14 34 28" stroke="#7BB545" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="24" cy="24" r="4" fill="#7BB545"/></svg>
+                    </div>
+                    <div class="benefit-text">
+                        <h3>Versterking van de lokale landbouw</h3>
+                        <p>Samenwerking tussen akkerbouwers en veehouders zorgt voor een sterke, circulaire regionale economie.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════ -->
+    <!-- CTA Banner                                  -->
+    <!-- ════════════════════════════════════════════ -->
+    <section class="cta-banner">
+        <div class="container cta-content">
+            <h2>U vraagt, wij malen. Waar u maar wilt!</h2>
+            <p>Samen werken aan een efficiëntere en kortere voerketen.</p>
+            <a href="#contact" class="btn btn-primary btn-lg">Neem vrijblijvend contact op</a>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════ -->
+    <!-- Over ons                                    -->
+    <!-- ════════════════════════════════════════════ -->
+    <section class="section section-light" id="over-ons">
+        <div class="container">
+            <div class="section-header">
+                <h2>Over FeedOut Agri</h2>
+                <p>Van eigen grondstof naar eigen veevoer</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>FeedOut Agri is gespecialiseerd in het mobiel verwerken van losse grondstoffen tot hoogwaardig veevoer. Met onze Tropper Farm Mix 7516 komen wij naar uw erf om uw eigen of lokaal ingekochte grondstoffen te verwerken.</p>
+                    <p>Door grondstoffen lokaal te verwerken, creëren we een <strong>kortere voerketen</strong>, beperken we transportbewegingen en bieden we mogelijkheden om te besparen op voerkosten.</p>
+                    <p>Wij geloven in de kracht van de lokale landbouw. FeedOut Agri brengt akkerbouwers en veehouders dichter bij elkaar en draagt zo bij aan een <strong>efficiënte, circulaire en toekomstgerichte landbouw</strong>.</p>
+                </div>
+                <div class="about-photo">
+                    <img src="images/scale-end-bank.png" alt="Michiel Out - FeedOut Agri" class="about-img">
+                </div>
+                <div class="about-values">
+                    <div class="value-item">
+                        <span class="value-dot" style="background:#1B3F2B;"></span>
+                        <span>Lokaal</span>
+                    </div>
+                    <div class="value-item">
+                        <span class="value-dot" style="background:#7BB545;"></span>
+                        <span>Circulair</span>
+                    </div>
+                    <div class="value-item">
+                        <span class="value-dot" style="background:#1B3F2B;"></span>
+                        <span>Efficiënt</span>
+                    </div>
+                    <div class="value-item">
+                        <span class="value-dot" style="background:#7BB545;"></span>
+                        <span>Samenwerking</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════ -->
+    <!-- Demonstratie uitgelicht                     -->
+    <!-- ════════════════════════════════════════════ -->
+    <section class="section section-green" id="demonstratie">
+        <div class="container">
+            <div class="demo-layout">
+                <div class="demo-image">
+                    <img src="images/shop-face-west.png" alt="Uitnodiging demonstratie FeedOut Agri" class="demo-flyer">
+                </div>
+                <div class="demo-card">
+                    <div class="demo-badge">AANKONDIGING</div>
+                    <h2>Demonstratiedag FeedOut Agri</h2>
+                    <p class="demo-sub">Ontdek de mobiele voerfabriek in werking!</p>
+                    <div class="demo-details">
+                        <div class="demo-detail">
+                            <span class="demo-label">Datum</span>
+                            <span class="demo-value">Woensdag 20 januari 2027</span>
+                        </div>
+                        <div class="demo-detail">
+                            <span class="demo-label">Tijd</span>
+                            <span class="demo-value">13:30 uur</span>
+                        </div>
+                        <div class="demo-detail">
+                            <span class="demo-label">Locatie</span>
+                            <span class="demo-value">HK Holsteins<br>Laanweg 9, 1847 LM Zuidschermer</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">Aanmelden voor de demonstratie</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════ -->
+    <!-- Contact                                     -->
+    <!-- ════════════════════════════════════════════ -->
+    <section class="section section-light" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Neem contact op</h2>
+                <p>Benieuwd wat FeedOut Agri voor uw bedrijf kan betekenen? Wij denken graag met u mee.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="#1B3F2B" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </div>
+                        <div>
+                            <h4>Telefoon</h4>
+                            <a href="tel:+31643128945" class="contact-link">06 43 12 89 45</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="#1B3F2B" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        </div>
+                        <div>
+                            <h4>Adres</h4>
+                            <p class="contact-link">Noord-Holland / Alkmaar</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="#1B3F2B" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        </div>
+                        <div>
+                            <h4>E-mail</h4>
+                            <a href="mailto:info@feedoutagri.nl" class="contact-link">info@feedoutagri.nl</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="#25D366" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                        </div>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <a href="https://wa.me/31643128945" class="contact-link" target="_blank">Stuur een bericht</a>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Naam *</label>
+                            <input type="text" id="name" name="name" required placeholder="Uw naam">
+                        </div>
+                        <div class="form-group">
+                            <label for="bedrijf">Bedrijf</label>
+                            <input type="text" id="bedrijf" name="bedrijf" placeholder="Uw bedrijf">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">E-mail *</label>
+                            <input type="email" id="email" name="email" required placeholder="u@voorbeeld.nl">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Telefoon</label>
+                            <input type="tel" id="phone" name="phone" placeholder="06 12 34 56 78">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Onderwerp</label>
+                        <select id="subject" name="subject">
+                            <option value="">Kies een onderwerp...</option>
+                            <option value="demonstratie">Aanmelden demonstratiedag</option>
+                            <option value="offerte">Offerte aanvragen</option>
+                            <option value="informatie">Algemene informatie</option>
+                            <option value="samenwerking">Samenwerking</option>
+                            <option value="anders">Anders</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Bericht *</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Waar kunnen wij u mee helpen?"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Verzenden</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════ -->
+    <!-- Footer                                      -->
+    <!-- ════════════════════════════════════════════ -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="logo-text">FeedOut <span class="logo-accent">Agri</span></span>
+                    <p>De mobiele voerfabriek op uw erf. Lokaal, circulair en efficiënt.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigatie</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#diensten">Diensten</a></li>
+                        <li><a href="#werkwijze">Werkwijze</a></li>
+                        <li><a href="#voordelen">Voordelen</a></li>
+                        <li><a href="#over-ons">Over ons</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="tel:+31643128945">06 43 12 89 45</a></li>
+                        <li><a href="mailto:info@feedoutagri.nl">info@feedoutagri.nl</a></li>
+                        <li><a href="https://wa.me/31643128945" target="_blank">WhatsApp</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2027 FeedOut Agri. Alle rechten voorbehouden.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
