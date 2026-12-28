@@ -604,7 +604,7 @@ p { margin-bottom: 1em; color: var(--color-text-light); }
 }
 
 /* ════════════════════════════════════════════
-   Cookie banner (styled like announcement bar)
+   Cookie banner (zwarte balk onderaan)
    ════════════════════════════════════════════ */
 .cookie-banner {
   position: fixed;
@@ -612,10 +612,42 @@ p { margin-bottom: 1em; color: var(--color-text-light); }
   left: 0;
   right: 0;
   z-index: 9999;
+  background: var(--color-primary);
+  color: var(--color-white);
   transform: translateY(100%);
   transition: transform 0.35s ease;
+  padding: 10px 24px;
 }
 .cookie-banner.show { transform: translateY(0); }
+.cookie-banner .announcement-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0;
+}
+.cookie-banner .announcement-text {
+  flex: 1;
+  text-align: center;
+  font-size: 0.85rem;
+}
+.cookie-banner .announcement-close#cookieAccept {
+  background: var(--color-accent);
+  padding: 4px 14px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.cookie-banner .announcement-close#cookieReject {
+  font-size: 0.85rem;
+  text-decoration: none;
+  opacity: 0.8;
+  background: none;
+}
+.cookie-banner .announcement-close#cookieReject:hover { opacity: 1; }
 
 /* ════════════════════════════════════════════
    Cookie settings button (floating)
