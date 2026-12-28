@@ -616,3 +616,34 @@ p { margin-bottom: 1em; color: var(--color-text-light); }
   transition: transform 0.35s ease;
 }
 .cookie-banner.show { transform: translateY(0); }
+
+/* ════════════════════════════════════════════
+   Cookie settings button (floating)
+   ════════════════════════════════════════════ */
+.cookie-settings-btn {
+  position: fixed;
+  bottom: 1rem;
+  left: 1rem;
+  z-index: 9998;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  background: var(--color-primary);
+  color: var(--color-white);
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+  opacity: 0;
+  transform: scale(0.8);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  line-height: 1;
+}
+.cookie-settings-btn.visible {
+  opacity: 0.7;
+  transform: scale(1);
+}
+.cookie-settings-btn.visible:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}

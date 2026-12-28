@@ -473,10 +473,14 @@
     <!-- ════════════════════════════════════════════ -->
     <div id="cookieBanner" class="announcement-bar cookie-banner">
         <div class="announcement-inner">
-            <span class="announcement-text">Deze site gebruikt alleen functionele cookies — geen tracking zonder uw toestemming.</span>
-            <button id="cookieAccept" class="announcement-close" aria-label="Accepteren" style="font-size:1rem;font-weight:600;text-decoration:none;">Accepteren</button>
+            <span class="announcement-text">Deze site gebruikt alleen functionele cookies. Voor tracking (Google Analytics) vragen wij uw toestemming.</span>
+            <div style="display:flex;gap:8px;flex-shrink:0;">
+                <button id="cookieAccept" class="announcement-close" style="font-size:0.85rem;font-weight:600;text-decoration:none;background:var(--color-primary);padding:4px 14px;border-radius:4px;">Accepteren</button>
+                <button id="cookieReject" class="announcement-close" style="font-size:0.85rem;text-decoration:none;opacity:0.8;">Weigeren</button>
+            </div>
         </div>
     </div>
+    <button id="cookieSettingsBtn" class="cookie-settings-btn" aria-label="Cookie-instellingen" title="Cookie-instellingen">🍪</button>
 
     <script src="js/script.js"></script>
 </body>

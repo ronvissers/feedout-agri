@@ -93,16 +93,42 @@ if (contactForm) {
 // ── Cookie banner ──
 const cookieBanner = document.getElementById('cookieBanner');
 const cookieAccept = document.getElementById('cookieAccept');
+const cookieReject = document.getElementById('cookieReject');
+const cookieSettingsBtn = document.getElementById('cookieSettingsBtn');
+
+function applyCookieConsent(choice) {
+  localStorage.setItem('cookieConsent', choice);
+  cookieBanner.classList.remove('show');
+  if (choice === 'accepted') {
+    gtag('consent', 'update', {'analytics_storage': 'granted'});
+  } else {
+    gtag('consent', 'update', {'analytics_storage': 'denied'});
+  }
+  if (cookieSettingsBtn) cookieSettingsBtn.classList.add('visible');
+}
+
+function showCookieBanner() {
+  if (cookieBanner) cookieBanner.classList.add('show');
+  if (cookieSettingsBtn) cookieSettingsBtn.classList.remove('visible');
+}
 
 if (cookieBanner && cookieAccept) {
-  if (!localStorage.getItem('cookieConsent')) {
-    setTimeout(() => cookieBanner.classList.add('show'), 500);
+  const saved = localStorage.getItem('cookieConsent');
+  if (!saved) {
+    setTimeout(showCookieBanner, 500);
+  } else {
+    if (cookieSettingsBtn) cookieSettingsBtn.classList.add('visible');
   }
 
-  cookieAccept.addEventListener('click', () => {
-    localStorage.setItem('cookieConsent', 'accepted');
-    cookieBanner.classList.remove('show');
-    // Google Analytics toestemming verlenen
-    gtag('consent', 'update', {'analytics_storage': 'granted'});
+  cookieAccept.addEventListener('click', () => applyCookieConsent('accepted'));
+  if (cookieReject) {
+    cookieReject.addEventListener('click', () => applyCookieConsent('rejected'));
+  }
+}
+
+// ── Cookie settings knop – toon banner opnieuw ──
+if (cookieSettingsBtn) {
+  cookieSettingsBtn.addEventListener('click', () => {
+    showCookieBanner();
   });
 }
