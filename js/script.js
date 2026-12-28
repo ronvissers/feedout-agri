@@ -102,7 +102,7 @@ if (cookieBanner && cookieAccept) {
   cookieAccept.addEventListener('click', () => {
     localStorage.setItem('cookieConsent', 'accepted');
     cookieBanner.classList.remove('show');
-    // Google Analytics toestemming verlenen via GTM
-    dataLayer.push({'event': 'consent_update', 'analytics_storage': 'granted'});
+    // Google Analytics toestemming verlenen
+    gtag('consent', 'update', {'analytics_storage': 'granted'});
   });
 }
