@@ -67,8 +67,8 @@ if (contactForm) {
       if (el) data.append(field, el.value);
     });
 
-    // Use FormSubmit or similar service
-    fetch('https://formsubmit.co/ajax/info@feedoutagri.nl', {
+    // Send to our own server (email address stays server-side)
+    fetch('/contact.php', {
       method: 'POST',
       headers: { 'Content-Type': 'application/x-www-form-urlencoded', 'Accept': 'application/json' },
       body: data
