@@ -89,3 +89,20 @@ if (contactForm) {
     });
   });
 }
+
+// ── Cookie banner ──
+const cookieBanner = document.getElementById('cookieBanner');
+const cookieAccept = document.getElementById('cookieAccept');
+
+if (cookieBanner && cookieAccept) {
+  if (!localStorage.getItem('cookieConsent')) {
+    setTimeout(() => cookieBanner.classList.add('show'), 500);
+  }
+
+  cookieAccept.addEventListener('click', () => {
+    localStorage.setItem('cookieConsent', 'accepted');
+    cookieBanner.classList.remove('show');
+    // Placeholder voor Google Analytics:
+    // if (typeof gtag === 'function') gtag('consent', 'update', { analytics_storage: 'granted' });
+  });
+}
